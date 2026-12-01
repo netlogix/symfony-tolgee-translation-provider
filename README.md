@@ -20,7 +20,7 @@ DSN=tolgee://PROJECT_ID:API_KEY@default/[FILTER_STATES]
 where:
  - `PROJECT_ID` is your tolgee Project ID
  - `API_KEY` is your Tolgee API key
- - `[FILTER_STATES]` this argument is optional.<br>Filter translations with state, multiple states separated by comma.<br>Possible values: `UNTRANSLATED`, `TRANSLATED`, `REVIEWED`<br>[tolgee export API](https://tolgee.io/api#tag/Export/operation/export_1)
+ - `[FILTER_STATES]` this argument is optional.<br>Filter translations with state, multiple states separated by comma.<br>Possible values: `UNTRANSLATED`, `TRANSLATED`, `REVIEWED`<br>[tolgee export API](https://docs.tolgee.io/api/export-data)
 
 Message format
 -----------
@@ -32,7 +32,7 @@ Tolgee converts placeholders like `%s` or `%d` to ICU (`{0}`, `{0, number}`) on 
 DSN=tolgees://PROJECT_ID:API_KEY@default?message_format=PHP_SPRINTF
 ```
 
-Possible values: `C_SPRINTF`, `PHP_SPRINTF`, `JAVA_STRING_FORMAT`, `APPLE_SPRINTF`, `RUBY_SPRINTF`, `I18NEXT`, `ICU`, `PYTHON_PERCENT`<br>[tolgee export API](https://tolgee.io/api#tag/Export/operation/export_1)
+Possible values: `C_SPRINTF`, `PHP_SPRINTF`, `JAVA_STRING_FORMAT`, `APPLE_SPRINTF`, `RUBY_SPRINTF`, `I18NEXT`, `ICU`, `PYTHON_PERCENT`<br>[tolgee export API](https://docs.tolgee.io/api/export-data)
 
 Empty translations
 -----------
