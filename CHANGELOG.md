@@ -1,3 +1,15 @@
+# [2.3.0](https://github.com/netlogix/symfony-tolgee-translation-provider/compare/v2.2.0...v2.3.0) (2026-12-02)
+
+
+### Bug Fixes
+
+* only treat no_exported_result as empty export ([0f5fe65](https://github.com/netlogix/symfony-tolgee-translation-provider/commit/0f5fe656c27867b03c30ac6cdc36e04e55b65c41))
+
+
+### Features
+
+* adds message_format DSN option for exports ([d149d10](https://github.com/netlogix/symfony-tolgee-translation-provider/commit/d149d10cb3c7435a5e4a563e5f34558ec2bc757f))
+
 # [2.2.0](https://github.com/netlogix/symfony-tolgee-translation-provider/compare/v2.1.0...v2.2.0) (2026-11-27)
 
 
